@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Jeevitha V S — Full Stack Developer Portfolio" />
+<title>Jeevitha V S | Full Stack Developer</title>
+<link rel="stylesheet" href="/css/style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-ring"></div>
+    <div class="loader-text">JVS</div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">JVS</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internship">Internship</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home" onclick="closeMobile()">Home</a></li>
+    <li><a href="#about" onclick="closeMobile()">About</a></li>
+    <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
+    <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+    <li><a href="#internship" onclick="closeMobile()">Internship</a></li>
+    <li><a href="#education" onclick="closeMobile()">Education</a></li>
+    <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="label">Portfolio · 2025</span>
+      <h1>Hi, I'm <span class="gradient-text">Jeevitha V S</span></h1>
+      <p class="hero-tagline">Full Stack Developer &nbsp;·&nbsp; Web Developer &nbsp;·&nbsp; UI/UX Enthusiast</p>
+      <p class="hero-desc">A Computer Science & Engineering student passionate about building responsive web applications, solving real-world problems, and crafting beautiful digital experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-frame">
+        <img src="/images/profile.jpg" alt="Jeevitha V S" class="hero-photo" id="profilePhoto" />
+        <div class="hero-badge">🎓 CSE · CGPA 8.03</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-inner">
+    <div class="section-label">Get to Know Me</div>
+    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I am currently pursuing a Bachelor of Engineering in Computer Science and Engineering at <strong class="accent-text">RMK College of Engineering and Technology</strong>, maintaining a strong CGPA of 8.03.</p>
+        <p>My career objective is to leverage my technical skills and creativity in software development to build innovative digital solutions while contributing effectively to organizational growth and professional excellence.</p>
+        <p>I possess strong analytical thinking, problem-solving abilities, and a genuine passion for developing user-friendly applications that make a real difference.</p>
+        <div class="interests">
+          <span class="interest-tag">Full Stack Development</span>
+          <span class="interest-tag">Front-End Development</span>
+          <span class="interest-tag">UI/UX Design</span>
+          <span class="interest-tag">Database Management</span>
+          <span class="interest-tag">Software Engineering</span>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">8.03</div>
+          <div class="stat-label">Current CGPA</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">4+</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Class X Score</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-alt">
+  <div class="section-inner">
+    <div class="section-label">What I Work With</div>
+    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- Populated by JS from API -->
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-inner">
+    <div class="section-label">What I've Built</div>
+    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    <div class="projects-grid" id="projectsGrid">
+      <!-- Populated by JS from API -->
+    </div>
+  </div>
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship" class="section section-alt">
+  <div class="section-inner">
+    <div class="section-label">Work Experience</div>
+    <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+    <div class="internship-card">
+      <div class="intern-left">
+        <div class="intern-label">Role</div>
+        <div class="intern-title">Web Development Intern</div>
+        <div class="intern-company">Wiztech Automation Solutions Pvt. Ltd.</div>
+        <div class="intern-date">📅 May 2025 – June 2025 · Offline</div>
+        <ul class="intern-list">
+          <li>Developed web-based applications using modern technologies</li>
+          <li>Worked on responsive user interfaces for multiple platforms</li>
+          <li>Implemented frontend functionality with best practices</li>
+          <li>Collaborated on project development in a team environment</li>
+        </ul>
+      </div>
+      <div class="intern-right">
+        <div class="intern-label">Key Learnings</div>
+        <div class="intern-title" style="font-size:20px;margin-bottom:20px;">Skills Gained</div>
+        <ul class="intern-list">
+          <li>Full development lifecycle from planning to deployment</li>
+          <li>Frontend and backend integration techniques</li>
+          <li>Project deployment concepts and best practices</li>
+          <li>Industry-level development standards and workflows</li>
+        </ul>
+        <div class="cert-badge-box">
+          <div class="cert-badge-label">Certificate Issued By</div>
+          <div class="cert-badge-value">Wiztech Automation Solutions Pvt. Ltd.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <div class="section-inner">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education <span class="gradient-text">Journey</span></h2>
+    <div class="edu-timeline" id="eduTimeline">
+      <!-- Populated by JS from API -->
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <div class="section-label">Achievements & Recognition</div>
+    <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+    <div class="certs-grid">
+      <div class="cert-card"><div class="cert-icon">🌐</div><div><div class="cert-name">Web Development Internship</div><div class="cert-issuer">Wiztech Automation Solutions Pvt. Ltd.</div></div></div>
+      <div class="cert-card"><div class="cert-icon">🏆</div><div><div class="cert-name">Soft Skills — Elite</div><div class="cert-issuer">NPTEL</div></div></div>
+      <div class="cert-card"><div class="cert-icon">🥈</div><div><div class="cert-name">Introduction to IoT — Elite Silver</div><div class="cert-issuer">NPTEL</div></div></div>
+      <div class="cert-card"><div class="cert-icon">📜</div><div><div class="cert-name">NCRACT'25 Participation</div><div class="cert-issuer">National Level Conference</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY HIRE ME -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">My Value Proposition</div>
+    <h2 class="section-title">Why <span class="gradient-text">Hire Me?</span></h2>
+    <div class="hire-grid">
+      <div class="hire-card"><div class="hire-icon">💻</div><div class="hire-title">Full Stack Foundation</div><div class="hire-desc">Strong knowledge of both frontend and backend technologies enabling end-to-end development.</div></div>
+      <div class="hire-card"><div class="hire-icon">🎨</div><div class="hire-title">UI/UX Awareness</div><div class="hire-desc">Designing with the user in mind — creating interfaces that are intuitive, accessible, and beautiful.</div></div>
+      <div class="hire-card"><div class="hire-icon">🧩</div><div class="hire-title">Problem Solver</div><div class="hire-desc">Analytical thinker who approaches every challenge with a structured, logical methodology.</div></div>
+      <div class="hire-card"><div class="hire-icon">⚡</div><div class="hire-title">Quick Learner</div><div class="hire-desc">Rapidly adapts to new technologies, frameworks, and processes with enthusiasm.</div></div>
+      <div class="hire-card"><div class="hire-icon">🤝</div><div class="hire-title">Team Player</div><div class="hire-desc">Strong communication and collaboration skills from academic projects and internship.</div></div>
+      <div class="hire-card"><div class="hire-icon">📈</div><div class="hire-title">Consistent Performer</div><div class="hire-desc">Demonstrated consistent academic excellence including a perfect 100% score in Class X.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section section-alt">
+  <div class="section-inner">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+    <div class="contact-grid">
+      <div class="contact-links-col">
+        <p class="contact-sub">I'm open to full-time roles, internships, and collaborations. Let's build something great together!</p>
+        <div class="contact-links">
+          <a href="mailto:vsjeevitha2006@gmail.com" class="contact-link"><div class="contact-link-icon">📧</div><div><div class="contact-link-label">Email</div><div class="contact-link-value">vsjeevitha2006@gmail.com</div></div></a>
+          <a href="tel:+919092176739" class="contact-link"><div class="contact-link-icon">📱</div><div><div class="contact-link-label">Phone</div><div class="contact-link-value">+91 9092176739</div></div></a>
+          <a href="https://linkedin.com/in/jeevitha-v-s-3352b12b0" target="_blank" class="contact-link"><div class="contact-link-icon">💼</div><div><div class="contact-link-label">LinkedIn</div><div class="contact-link-value">jeevitha-v-s-3352b12b0</div></div></a>
+          <a href="https://github.com/JEEVITHA27104" target="_blank" class="contact-link"><div class="contact-link-icon">💻</div><div><div class="contact-link-label">GitHub</div><div class="contact-link-value">JEEVITHA27104</div></div></a>
+          <div class="contact-link" style="cursor:default;"><div class="contact-link-icon">📍</div><div><div class="contact-link-label">Location</div><div class="contact-link-value">Tiruvallur, Tamil Nadu, India</div></div></div>
+        </div>
+      </div>
+      <div class="contact-form-col">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              <span class="field-error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Collaboration" required />
+            <span class="field-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+            <span class="field-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span id="btnText">Send Message</span>
+            <span id="btnLoader" class="btn-loader" style="display:none;">Sending...</span>
+          </button>
+          <div id="formMsg" class="form-message" style="display:none;"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Jeevitha V S &nbsp;·&nbsp; Designed & Developed with ♥ &nbsp;·&nbsp; Tiruvallur, Tamil Nadu</p>
+  <p class="footer-stack">Built with Node.js · Express · MongoDB · Vanilla JS</p>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
